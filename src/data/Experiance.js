@@ -8,8 +8,8 @@ const  experiance = [
     current:true
   } ,
   {
-    period :"Apr 2025 - Jan 2026" ,
-    rol:"Solution Architect - Pre-Sales",
+    period :"Nov 2024 - Jan 2026" ,
+    rol:"Technical Pre-Sales & Solution Consulting",
     company :"TQNIA for Information Technology Company.",
     desc :"Translates business requirements into scalable technical solutions and delivers demos and proposals aligned with client needs." ,
     tech :["React" , "JavaScript" , "Bootstrap" , "TailwindCss"] ,
@@ -24,7 +24,7 @@ const  experiance = [
   //   current:false
   // } ,
   {
-    period :"Feb 2024 - Mar 2025" ,
+    period :"Apr 2024 - Oct 2025" ,
     rol:"Front-End Developer",
     company :"Quickly Company.",
     desc :"Builds responsive and interactive web interfaces using React and Next.js, focusing on user experience and performance",
