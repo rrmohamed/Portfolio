@@ -5,7 +5,7 @@ import hero_bg from "./../../../assets/images/hero-bg.jpg" ;
 import personal_image from "./../../../assets/images/personale-photo.jpg"
 import Button from './../../common/Button/Button';
 import { AnimatedBorderButton } from "../../common/AnimatedBorderButton/AnimatedBorderButton";
-import cv from "./../../../assets/mohamed abdelkareem-CV.pdf"
+import cv from "./../../../assets/Mohamed Abdelkareem _ Software Engineer.pdf"
 import SocialIcons from "../../../data/SocialIcons";
 import Skills from './../../../data/Skills';
 
@@ -65,7 +65,9 @@ const Hero = () => {
           </div>
 
           <div className="btns flex flex-wrap gap-4 items-center animate-fade-in animation-delay-300">
-            <Button className="cursor-pointer" size="lg">Contact Me <ArrowRight className="w-5 h-5" /> </Button>
+            <a href="#contact">
+              <Button  className="cursor-pointer" size="lg">Contact Me <ArrowRight className="w-5 h-5" /> </Button>
+            </a>
             
               <AnimatedBorderButton href={cv} >
                 {/* <a href={cv} download className="flex items-center justify-center gap-2"> */}

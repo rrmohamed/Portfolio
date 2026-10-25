@@ -1,5 +1,8 @@
 
 import { ArrowUp, Circle, Brain } from "lucide-react";
+// import NavLinks from "../../../data/NavLinks";
+// import NavLinks from "../../../data/NavLinks";
+// import SocialIcons from "../../../data/SocialIcons";
 
 export default function Footer() {
   return (
@@ -47,7 +50,7 @@ export default function Footer() {
             <h3 className="font-semibold mb-5">Connect</h3>
           <div className="flex gap-4">
             {SocialIcons.map((social, i) => (
-              <a  key={i}  href={social.link}  className="cursor-pointer group relative w-11 h-11 flex items-center justify-center rounded-xl border border-white/10 bg-white/5 hover:border-primary transition duration-500 overflow-hidden">
+              <a  key={i}  href={social.href}  className="cursor-pointer group relative w-11 h-11 flex items-center justify-center rounded-xl border border-white/10 bg-white/5 hover:border-primary transition duration-500 overflow-hidden">
                 <span className="absolute inset-0 bg-primary opacity-0 group-hover:opacity-20 blur-xl transition" />
                 <social.icon  size={18}  className="relative z-10 group-hover:text-primary transition duration-300"/>
               </a>
