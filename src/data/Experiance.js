@@ -1,11 +1,19 @@
 const  experiance = [
   {
     period :"Present" ,
+    rol:"Information Systems Specialist",
+    company :"Ministry of Transport- LDP.",
+    desc :"Information Systems Specialist responsible for developing and enhancing enterprise systems, managing databases, and maintaining operating systems to ensure efficient and reliable IT operations.",
+    tech :[] ,
+    current:true
+  } ,
+  {
+    period :"Jan 2026 - Oct 2026" ,
     rol:"Front-End Developer (Part-Time)",
     company :"Amr Tech.",
     desc :"Delivered custom web solutions for small businesses and startups. Built 5+ websites and applications, handling everything from design to deployment.",
     tech :["JavaScript","Jquery","WordPress","Bootstarp"] ,
-    current:true
+    current:false
   } ,
   {
     period :"Nov 2024 - Jan 2026" ,
